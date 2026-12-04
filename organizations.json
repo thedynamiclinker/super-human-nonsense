@@ -1,0 +1,58 @@
+[
+  {
+    "login": "thedynamiclinker",
+    "name": "The Dynamic Linker",
+    "mark": "ld",
+    "color": "pine",
+    "topics": ["software"],
+    "description": "Developer tools and field notes on building software in the age of AI."
+  },
+  {
+    "login": "the-old-books",
+    "name": "The Old Books",
+    "mark": "Ob",
+    "color": "clay",
+    "topics": ["books", "languages"],
+    "description": "Reading editions of old texts, from Gilgamesh to books from China, Greece, India, and Rome."
+  },
+  {
+    "login": "logos-demos",
+    "name": "Logos Demos",
+    "mark": "Λ",
+    "color": "gold",
+    "topics": ["books", "software"],
+    "description": "The home of Burn Math Class, Sudocode, and We The Nameless: Genesis."
+  },
+  {
+    "login": "shower-shoes",
+    "name": "Shower Shoes",
+    "mark": "Ss",
+    "color": "blue",
+    "topics": ["books", "languages"],
+    "description": "Books and tools for learning to read unfamiliar scripts, starting with Sumerian cuneiform."
+  },
+  {
+    "login": "the-third-mountain",
+    "name": "The Third Mountain",
+    "mark": "Ⅲ",
+    "color": "clay",
+    "topics": ["software", "languages"],
+    "description": "Experiments where Biblical Hebrew, old texts, and software meet."
+  },
+  {
+    "login": "worse-is-better",
+    "name": "Worse Is Better",
+    "mark": "~",
+    "color": "pine",
+    "topics": ["software"],
+    "description": "Code we don't hate. Systems tools, Nix work, and experiments in software design."
+  },
+  {
+    "login": "yhwhs-sacred-landfill",
+    "name": "YHWH’s Sacred Landfill",
+    "mark": "Yl",
+    "color": "gold",
+    "topics": ["software"],
+    "description": "The attic for older code and experiments, from shell tools to operating systems."
+  }
+]

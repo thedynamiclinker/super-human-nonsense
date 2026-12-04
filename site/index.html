@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="The public directory of The Root Enterprise. Explore our GitHub organizations, software, old books, and Sumerian lessons for kids.">
+  <meta name="theme-color" content="#f8f7f2">
+  <title>The Root Enterprise</title>
+  <link rel="icon" href="assets/root.png" type="image/png">
+  <link rel="stylesheet" href="site.css">
+  <script src="directory.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header" id="top">
+    <div class="wrap header-inner">
+      <a class="brand" href="./">
+        <span class="brand-mark" aria-hidden="true">√</span>
+        <span>The Root Enterprise</span>
+      </a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="#organizations">Organizations</a>
+        <a href="#sites">Sites</a>
+      </nav>
+      <a class="github-link" href="https://github.com/thedynamiclinker">GitHub <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="wrap hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span aria-hidden="true"></span> Public directory</p>
+        <h1 id="hero-title">Toward a<br> pro-human<br> <em>AI apocalypse.</em></h1>
+        <p class="hero-intro">We’re a small group making software, opening up old books, and teaching kids to read some of the world’s first writing.</p>
+        <div class="hero-actions">
+          <a class="primary-link" href="#organizations">Explore organizations <span aria-hidden="true">↓</span></a>
+          <a class="text-link" href="#sites">Visit our sites <span aria-hidden="true">↓</span></a>
+        </div>
+      </div>
+      <img class="hero-image" src="assets/tablet-and-circuit.webp" width="1536" height="1024" fetchpriority="high" alt="A clay tablet with cuneiform marks resting on an old circuit board">
+    </section>
+
+    <section class="directory" id="organizations" aria-labelledby="organizations-title">
+      <div class="wrap">
+        <div class="section-heading">
+          <div>
+            <h2 id="organizations-title">Organizations</h2>
+            <p>Find our teams and their public repositories.</p>
+          </div>
+          <div class="search" id="directory-search" hidden>
+            <label class="sr-only" for="query">Search organizations and repositories</label>
+            <input type="search" id="query" placeholder="Search organizations and repos…" autocomplete="off">
+          </div>
+        </div>
+
+        <div class="directory-toolbar" id="directory-toolbar" hidden>
+          <div class="filters" role="group" aria-label="Filter by topic">
+            <button type="button" data-filter="all" aria-pressed="true">All</button>
+            <button type="button" data-filter="software" aria-pressed="false">Software</button>
+            <button type="button" data-filter="books" aria-pressed="false">Books</button>
+            <button type="button" data-filter="languages" aria-pressed="false">Languages</button>
+          </div>
+          <output id="result-count" aria-live="polite"></output>
+        </div>
+
+        <div class="organizations-grid" id="organization-list">
+$organizations
+        </div>
+        <div class="empty-state" id="no-results" hidden>
+          <p>No organizations or repositories match your search.</p>
+          <button class="text-link" type="button" id="clear-filters">Clear search and filters</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap sites" id="sites" aria-labelledby="sites-title">
+      <div class="section-heading">
+        <div>
+          <h2 id="sites-title">Our sites</h2>
+          <p>Read more about the work and try it for yourself.</p>
+        </div>
+      </div>
+      <div class="sites-grid">
+        <article class="site-card site-card-software">
+          <p class="site-topic">Software &amp; AI</p>
+          <h3>The Dynamic Linker</h3>
+          <p>Software tools for working programmers, and notes on keeping human judgment at the center of AI-assisted work.</p>
+          <a class="text-link" href="https://thedynamiclinker.com/">thedynamiclinker.com <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="site-card site-card-books">
+          <p class="site-topic">Books &amp; languages</p>
+          <h3>We The Nameless</h3>
+          <p>A reader’s companion to Genesis and a Sumerian curriculum children can start with clay, paper, and a few wedges.</p>
+          <a class="text-link" href="https://wethenameless.com/">wethenameless.com <span aria-hidden="true">↗</span></a>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <a class="brand" href="#top">
+        <span class="brand-mark" aria-hidden="true">√</span>
+        <span>The Root Enterprise</span>
+      </a>
+      <a class="text-link" href="mailto:root@thedynamiclinker.com">Contact <span aria-hidden="true">↗</span></a>
+    </div>
+  </footer>
+</body>
+</html>
