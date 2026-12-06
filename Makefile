@@ -4,20 +4,23 @@ PYTHON ?= python3
 PORT ?= 8000
 BIND ?= 127.0.0.1
 PUBLIC ?= 0
+GRAPH ?= etc/graph.json
 
-.PHONY: build build-public check serve clean enterprise-organizations
+.PHONY: build website build-public check serve clean enterprise-organizations
 
-build:
-	$(PYTHON) scripts/build.py $(if $(filter 1,$(PUBLIC)),--public-repositories)
+build: website
+
+website:
+	$(PYTHON) scripts/reader.py --graph "$(GRAPH)" $(if $(filter 1,$(PUBLIC)),--public-repositories)
 
 build-public: PUBLIC = 1
-build-public: build
+build-public: website
 
-check: build
+check: website
 	$(PYTHON) -m unittest discover -s scripts
 
-serve: build
-	$(PYTHON) -m http.server $(PORT) --bind $(BIND) --directory build
+serve: website
+	$(PYTHON) -m http.server "$(PORT)" --bind "$(BIND)" --directory build
 
 clean:
 	rm -rf build

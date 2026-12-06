@@ -1,36 +1,22 @@
-# The Root Enterprise
+# Super Human Nonsense
 
-The public front door for The Root Enterprise, at `https://thedynamiclinker.github.io/` once Pages is enabled. The directory lists our GitHub organizations and the repositories GitHub marks public. The two companion sites are Obsidian Publish vaults.
+Pick a word, then follow the words that give it meaning. This reader has six rooms for everyday language, human nature, learning, computing, YHWH, and old stories. Each room has its own reading and the corresponding longer book. The dictionary works offline, including its search and word lookup.
 
-## Preview and build
-
-Run these commands from this repository with Make and Python 3.9 or newer.
+## Build and preview
 
 ```sh
-make serve          # preview at http://127.0.0.1:8000/
-make serve PUBLIC=1 # include public repositories from GitHub in the preview
-make check          # build and check public repository filtering
-make build-public   # build the full site into build/
+make website              # writes build/index.html
+make serve                # preview at http://127.0.0.1:8000/
+make check                # validate the reader and legacy directory
 ```
 
-`make build` works offline. Each organization always has a direct GitHub directory link. The public build adds repository names, descriptions, archive status, and links. If a listing is unavailable during a build, the direct GitHub link still works as the entry point. The generated `build/` directory can also be uploaded to any static web host.
+The site uses the graph exported by Human Says Nonsense. In the Root Enterprise workspace, `make sync` from Alpha Omega refreshes `etc/graph.json`. Keep that generated snapshot with this repo for standalone builds. Build against another export with `make website GRAPH=/path/to/graph.json`.
 
-Edit `organizations.json` to update the organization cards. The initial list follows the current workspace checkouts. To get GitHub’s current enterprise membership, run `make enterprise-organizations` locally with `gh` signed in as an enterprise admin with `read:enterprise`. Compare those names to `organizations.json` and add the organizations intended for the public directory. The Pages workflow uses GitHub’s public repository endpoint and its own read-only token.
+Edit the room readings in `reader/rooms.json`. Each whitespace-separated word resolves to a single dictionary ID. Use `surface=term` for an inflection or to spell out which specialized sense to link. Prose in a room is checked against that room's vocabulary. Lookup shows the core and the room's visible context additions, with other tagged contexts available in the same panel. The dictionary entries are regular HTML link destinations and still work without JavaScript.
 
-## Publish the GitHub directory
+## Root Enterprise directory
 
-The home for this site is `thedynamiclinker/thedynamiclinker.github.io`, a public organization site on GitHub Pages. If the repository is new, create it once, then push this checkout’s `master` branch. Use a GitHub account with permission to create repositories in `thedynamiclinker` and administer Pages.
-
-```sh
-gh auth login --hostname github.com
-gh auth setup-git
-gh repo create thedynamiclinker/thedynamiclinker.github.io --public --description 'Public directory for The Root Enterprise'
-git push https://github.com/thedynamiclinker/thedynamiclinker.github.io.git master
-```
-
-If the repository already exists, skip the creation command. If it already has site files, integrate this checkout’s changes into its `master` branch and push from that checkout.
-
-On GitHub, open **Settings → Pages** and select **GitHub Actions** under **Source**. In **Actions**, open **Publish Root Enterprise directory** and choose **Run workflow** on `master`. Open the deployed URL from the workflow run. Future pushes to `master` publish the latest site, and the daily run refreshes the repository listings.
+The earlier directory is available at `build/directory/index.html`. `make serve PUBLIC=1` also fetches public repository listings for it. Edit `organizations.json` for the organization cards. To compare the cards to current enterprise membership, run `make enterprise-organizations` with `gh` signed in as an enterprise admin with `read:enterprise`.
 
 ## Update the Obsidian Publish sites
 

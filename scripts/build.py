@@ -121,7 +121,7 @@ def organization_card(org, repositories):
           </article>'''
 
 
-def build_site(include_repositories):
+def build_site(include_repositories, output=ROOT / "build"):
     cards = []
     token = os.environ.get("GITHUB_TOKEN")
     for org in read_organizations():
@@ -137,7 +137,6 @@ def build_site(include_repositories):
 
     template = Template((SITE / "index.html").read_text(encoding="utf-8"))
     page = template.substitute(organizations="\n".join(cards))
-    output = ROOT / "build"
     output.mkdir(exist_ok=True)
     shutil.copytree(SITE / "assets", output / "assets", dirs_exist_ok=True)
     for asset in ("site.css", "directory.js"):

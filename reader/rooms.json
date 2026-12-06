@@ -1,0 +1,146 @@
+{
+  "landing": {
+    "heading": "A word is a door.",
+    "intro": [
+      "Pick a word. See what it means=mean. Then try a word inside it.",
+      "A machine can write a line. People still have to ask what it means=mean. We put our words where we can look at them together."
+    ],
+    "demo": "What is the source of a word?",
+    "questions": "What do you want to know?",
+    "after": "Take one word into another room. See what changes=change."
+  },
+  "rooms": {
+    "hsn": {
+      "label": "Everyday life",
+      "heading": "What does a word do?",
+      "summary": "Start with a word you use all the time.",
+      "example": "What is the source of a word?",
+      "sections": [
+        {
+          "heading": "Start with a cup",
+          "paragraphs": [
+            "Put a cup on a table. Tell a friend where it is. You can do a lot with cup, table, and on.",
+            "Now open the word on. Follow a word inside it. You can walk through a small part of what you and your friend already know."
+          ]
+        },
+        {
+          "heading": "Take the word with you",
+          "paragraphs": [
+            "Think of a place where you use a word in your own way. If we keep your use with that place, a friend can see why it makes=make sense there.",
+            "Open a word again in another room. The first meaning stays=stay. Look for who is using=use it and what they are trying=try to do."
+          ]
+        }
+      ]
+    },
+    "shn": {
+      "label": "Human nature",
+      "heading": "Why did they do that?",
+      "summary": "Think through a thing people do.",
+      "example": "What is the source of fear?",
+      "sections": [
+        {
+          "heading": "Look for a cause",
+          "paragraphs": [
+            "A child cries=cry and someone comes=come to help. You might guess that the child wants=want a person or that the child is in pain. Both can be true.",
+            "A guess about a reason is a hypothesis. Ask what you would see if the guess were=be wrong. Ask what you would see if it were=be right."
+          ]
+        },
+        {
+          "heading": "Keep the other person in mind",
+          "paragraphs": [
+            "Care is something people do. Fear is something people feel. The same act can be a way to care and a way to keep fear inside.",
+            "Try the word care. Keep the act, the feeling, and the reason apart. Now ask what each person in the room can see."
+          ]
+        }
+      ]
+    },
+    "nhs": {
+      "label": "Learning",
+      "heading": "Try it with two things.",
+      "summary": "Teach with a thing that is already here.",
+      "example": "Find the source. Move one rock. Count again.",
+      "sections": [
+        {
+          "heading": "Put two rocks=rock here",
+          "paragraphs": [
+            "Put two rocks=rock on the ground. Move one away. How many rocks=rock can you see?",
+            "Give the other rock to a friend. Ask the friend what changed=change. Ask what is still the same."
+          ]
+        },
+        {
+          "heading": "Let the friend make the test",
+          "paragraphs": [
+            "Ask a friend to try it with two new things. Help with words when the friend asks=ask. Let the friend show you a way that you did not think of.",
+            "Use a word you both know. Open it. Choose one word inside it and try to show that word with a thing you can see."
+          ]
+        }
+      ]
+    },
+    "hns": {
+      "label": "Computing",
+      "heading": "See a word do work.",
+      "summary": "Follow a name through a shell or a model.",
+      "example": "Check the source of an output=hns-output.",
+      "sections": [
+        {
+          "heading": "Follow the pipe=hns-pipe",
+          "paragraphs": [
+            "In a shell, a pipe=hns-pipe takes=take what one program writes=write and gives=give it to another. Follow input=hns-input and output=hns-output to see where the work goes.",
+            "The next program can read the output=hns-output. A person can also read it. If the line is wrong, you have a place to look."
+          ]
+        },
+        {
+          "heading": "Change one token=hns-token",
+          "paragraphs": [
+            "Give a model=hns-model a prompt=hns-prompt. Change one token=hns-token and ask again. Keep both answers=answer, so you can check what changed=change.",
+            "A model=hns-model can write a line that sounds=sound right. Check it against a thing you can see or a source you can read."
+          ]
+        }
+      ]
+    },
+    "nsh": {
+      "label": "YHWH and the shell",
+      "heading": "Make a place for your work.",
+      "summary": "Follow a note and see where it lives.",
+      "example": "Open the source of a note.",
+      "sections": [
+        {
+          "heading": "Open a place for a note",
+          "paragraphs": [
+            "Open a directory in YHWH. Open it as your root=nsh-slash. A link in a note can now take you to a word in that place.",
+            "Follow one word. Go back. Then open another note and see where the same word takes=take you."
+          ]
+        },
+        {
+          "heading": "Find the shell in a thing you know",
+          "paragraphs": [
+            "Open a file you can read. Find its name in the shell. What did you have to know about the place where the file lives=live?",
+            "Keep a note with the words you use to go there. You can come back to the note when you want to use the same path again."
+          ]
+        }
+      ]
+    },
+    "snh": {
+      "label": "Old stories",
+      "heading": "Hear the word again.",
+      "summary": "Read an old story close to the words.",
+      "example": "What is the source of this story?",
+      "sections": [
+        {
+          "heading": "Read the name out loud",
+          "paragraphs": [
+            "Read the word seneh. Say it out loud. Now read the line where a person saw the bush. What do you hear in the name?",
+            "Try the same line in your own words. Ask what the new words help you see and what they leave out."
+          ]
+        },
+        {
+          "heading": "Keep the line close",
+          "paragraphs": [
+            "A word can work one way in a verse and another way in a story. A translation can help a reader see one use. Try another gloss and see what it brings=bring out.",
+            "Put the text next to what you think it means=mean. The next reader can look at the same line and make a different guess."
+          ]
+        }
+      ]
+    }
+  }
+}
