@@ -1,7 +1,7 @@
 .DEFAULT_GOAL := build
 
 PYTHON ?= python3
-PORT ?= 8000
+PORT ?= 8433
 BIND ?= 127.0.0.1
 PUBLIC ?= 0
 GRAPH ?= etc/graph.json

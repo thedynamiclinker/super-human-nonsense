@@ -6,7 +6,7 @@ Pick a word, then follow the words that give it meaning. This reader has six roo
 
 ```sh
 make website              # writes build/index.html
-make serve                # preview at http://127.0.0.1:8000/
+make serve                # preview at http://127.0.0.1:8433/
 make check                # validate the reader and legacy directory
 ```
 
